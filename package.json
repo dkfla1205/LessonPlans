@@ -1,0 +1,9 @@
+{
+  "name": "entry-lesson-draft-generator",
+  "version": "1.0.0",
+  "description": "초등 실과·교수학습 지도안 및 활동지 초안 생성기 (Vercel 배포용)",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
